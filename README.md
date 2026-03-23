@@ -4,6 +4,7 @@ A production-ready collection of reusable custom React hooks designed to simplif
 
 **Deploy link:**<br/>
 https://tranquil-begonia-36560f.netlify.app/
+
 ## 🚀 Features
 🔁 Reusable logic with custom hooks<br/>
 ⚡ Clean and modular code structure<br/>
@@ -16,15 +17,18 @@ https://tranquil-begonia-36560f.netlify.app/
 
 ## ⚙️ Installation & Setup
 **Clone the repository:** <br/>
-git clone https://souvik-101-github.github.io/React-Custom-Hooks-Tutedude-/
+git clone https://github.com/Souvik-101-gitHub/React-Custom-Hooks-Tutedude-
 
-**Go to project folder:**<br/>
+**Github deploy link:** <br/>
+https://souvik-101-github.github.io/React-Custom-Hooks-Tutedude-/
+
+**Go to project folder:** <br/>
 cd React-Custom-Hooks-Tutedude-
 
-**Install dependencies:**<br/>
+**Install dependencies:** <br/>
 npm install
 
-**Run the project:**<br/>
+**Run the project:** <br/>
 npm run dev
 
 
