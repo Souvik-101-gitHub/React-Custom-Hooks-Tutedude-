@@ -1,7 +1,9 @@
 # 📦 React Custom Hooks – Tutedude
 
-A production-ready collection of reusable custom React hooks designed to simplify state management, API handling, and browser storage operations in modern React applications.
+A production-ready collection of reusable custom React hooks designed to simplify state management, API handling, and browser storage operations in modern React applications. 
 
+**Deploy link:**<br/>
+https://tranquil-begonia-36560f.netlify.app/
 ## 🚀 Features
 🔁 Reusable logic with custom hooks<br/>
 ⚡ Clean and modular code structure<br/>
@@ -9,12 +11,12 @@ A production-ready collection of reusable custom React hooks designed to simplif
 🎯 Beginner-friendly examples<br/>
 💡 Practical use cases (API calls, state management, etc.)<br/>
 
-# 📂 Project Structure
+## 📂 Project Structure
 <img width="543" height="252" alt="image" src="https://github.com/user-attachments/assets/de62b4f9-be1a-4bc1-b3db-9eb22fe5ad79" />
 
-# ⚙️ Installation & Setup
+## ⚙️ Installation & Setup
 **Clone the repository:** <br/>
-git clone https://github.com/Souvik-101-gitHub/React-Custom-Hooks-Tutedude-.git
+git clone https://souvik-101-github.github.io/React-Custom-Hooks-Tutedude-/
 
 **Go to project folder:**<br/>
 cd React-Custom-Hooks-Tutedude-
