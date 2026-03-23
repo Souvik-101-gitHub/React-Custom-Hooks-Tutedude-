@@ -1,9 +1,9 @@
 # 📦 React Custom Hooks – Tutedude
 
-A production-ready collection of reusable custom React hooks designed to simplify state management, API handling, and browser storage operations in modern React applications. 
+This project is a simple React application where I learned how to create and use custom hooks. <br/>
 
-**Deploy link:**<br/>
-https://tranquil-begonia-36560f.netlify.app/
+I created a custom hook called useFetch which is used to fetch data from an API and manage loading and error states.
+
 
 ## 🚀 Features
 🔁 Reusable logic with custom hooks<br/>
