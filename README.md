@@ -10,6 +10,16 @@ I created a custom hook called useFetch which is used to fetch data from an API 
 - Display product list
 - Handle loading and error
 
+## Project Structure
+
+src/
+├── components/
+│   └── ProductList.jsx  
+├── hooks/
+│   └── useFetch.js      
+├── App.jsx
+├── main.jsx
+
 ## 📂 Project Structure
 <img width="543" height="252" alt="image" src="https://github.com/user-attachments/assets/de62b4f9-be1a-4bc1-b3db-9eb22fe5ad79" />
 
