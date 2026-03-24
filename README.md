@@ -30,6 +30,7 @@ git clone https://github.com/Souvik-101-gitHub/React-Custom-Hooks-Tutedude-
 **Github deploy link:** <br/>
 https://souvik-101-github.github.io/React-Custom-Hooks-Tutedude-/
 
+```
 **Go to project folder:** <br/>
 cd React-Custom-Hooks-Tutedude-
 
@@ -38,6 +39,8 @@ npm install
 
 **Run the project:** <br/>
 npm run dev
+
+```
 
 ## What I Learned
 
