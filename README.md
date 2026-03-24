@@ -31,13 +31,13 @@ git clone https://github.com/Souvik-101-gitHub/React-Custom-Hooks-Tutedude-
 https://souvik-101-github.github.io/React-Custom-Hooks-Tutedude-/
 
 ```
-**Go to project folder:** <br/>
+Go to project folder:
 cd React-Custom-Hooks-Tutedude-
 
-**Install dependencies:** <br/>
+Install dependencies:
 npm install
 
-**Run the project:** <br/>
+Run the project:
 npm run dev
 
 ```
